@@ -18,6 +18,7 @@ These IDEs are built from the ground up with AI as a core feature, offering deep
 | **Zed** | Zed Industries | A high-performance, multiplayer editor written in Rust. | Blazing fast, built-in AI chat, collaborative coding. | [Website](https://zed.dev/) |
 | **Void** | Community | An open-source, privacy-focused alternative to Cursor. | Self-hosted models, privacy-first, VS Code compatible. | [Website](https://voideditor.com/) |
 | **PearAI** | PearAI | An open-source AI code editor focused on transparency. | Open-source, community-driven, extensible. | [Website](https://trypear.ai/) |
+| ReMynd | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | [remyndai.com](https://remyndai.com) |
 
 ## 🔌 AI Extensions & Plugins
 
